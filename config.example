@@ -1,0 +1,11 @@
+# Variables d'environnement à définir sur ta machine (ne jamais mettre de vraies valeurs dans ce fichier)
+TWITTERAPI_KEY=
+TWELVEDATA_KEY=
+ALPACA_KEY=
+ALPACA_SECRET=
+ANTHROPIC_API_KEY=
+TRUMP_ARCHIVE_URL=
+
+# SQL Server (valeurs par défaut : localhost et Donald_staging)
+SQL_SERVER=
+SQL_DATABASE=
